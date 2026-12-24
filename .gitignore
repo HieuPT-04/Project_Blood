@@ -1,0 +1,29 @@
+# Build outputs & dependencies
+node_modules/
+target/
+dist/
+build/
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Uploaded runtime files
+backend/uploads/blogs/*
+!backend/uploads/blogs/.gitkeep
+backend/uploads/notifications/*
+!backend/uploads/notifications/.gitkeep
